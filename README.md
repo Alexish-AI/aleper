@@ -23,6 +23,12 @@ Alexish Perception is an experimental browser automation project built around th
 
 The session log lets the user compare the action, its expected outcome and what appeared on the page.
 
+## Feedback and contact
+
+[Discussions](https://github.com/Alexish-AI/aleper/discussions) · [Ask a question](https://github.com/Alexish-AI/aleper/discussions/new?category=q-a) · [Suggest an idea](https://github.com/Alexish-AI/aleper/discussions/new?category=ideas) · [Report a bug](https://github.com/Alexish-AI/aleper/issues/new)
+
+For private inquiries and business proposals, email [contact@alexish.ru](mailto:contact@alexish.ru).
+
 ---
 
 *This example uses a fictional supplier. The repository describes the prototype. Source code and session logs remain private.*
