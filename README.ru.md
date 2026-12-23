@@ -23,6 +23,12 @@ Alexish Perception — экспериментальный проект упра�
 
 В журнале можно сопоставить действие агента, ожидаемый результат и то, что появилось на странице.
 
+## Обратная связь
+
+[Форум](https://github.com/Alexish-AI/aleper/discussions) · [Задать вопрос](https://github.com/Alexish-AI/aleper/discussions/new?category=q-a) · [Предложить идею](https://github.com/Alexish-AI/aleper/discussions/new?category=ideas) · [Сообщить об ошибке](https://github.com/Alexish-AI/aleper/issues/new)
+
+По личным вопросам и предложениям о сотрудничестве пишите на [contact@alexish.ru](mailto:contact@alexish.ru).
+
 ---
 
 *Поставщик и заявка вымышлены. Здесь опубликовано описание прототипа. Код и журналы сеансов остаются закрытыми.*
